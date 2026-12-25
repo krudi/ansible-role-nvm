@@ -11,6 +11,8 @@ on:
             - synchronize
             - reopened
 
+    workflow_dispatch:
+
     schedule:
         - cron: "0 22 * * 5"
 
