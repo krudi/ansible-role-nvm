@@ -4,7 +4,8 @@ All needed information about the [Git](https://git-scm.com) workflow.
 
 ## Creating a new branch
 
-In the best case, the branch should have a short summary. This avoids conflict with other branches, that also have similar changes.
+In the best case, the branch should have a short summary. This avoids conflict with other branches, that also have
+similar changes.
 
 - `git checkout -b add-docs-git-workflow main` - to create a new branch from the **main** branch
 
@@ -23,8 +24,11 @@ Those commit messages are based on [Conventional Commits](https://www.convention
 - revert: changes that have been reverted
 - style: formatting-only changes that do not affect meaning (whitespace, indentation)
 - test: adding missing tests or correcting existing tests
-- BREAKING CHANGE/BREAKING CHANGES: the commits that contains **BREAKING CHANGE** or **BREAKING CHANGES** in their body will be considered breaking changes
+- BREAKING CHANGE/BREAKING CHANGES: the commits that contains **BREAKING CHANGE** or **BREAKING CHANGES** in their body
+  will be considered breaking changes
 
 ## Creating a pull request
 
-After pushing your branch, you need to create a pull request for code review and test. Select the branch from, which you created the new branch as the target branch (at the moment **main** branch is default). The title of the pull request can have any description.
+After pushing your branch, you need to create a pull request for code review and test. Select the branch from, which you
+created the new branch as the target branch (at the moment **main** branch is default). The title of the pull request
+can have any description.
