@@ -10,7 +10,7 @@ jobs:
     auto-merge:
         name: Auto-merge patch and minor updates
         if: github.event.pull_request.user.login == 'dependabot[bot]'
-        runs-on: ubuntu-latest
+        runs-on: ubuntu-slim
         timeout-minutes: 5
         steps:
             - name: Read the update metadata
